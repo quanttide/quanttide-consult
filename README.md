@@ -15,6 +15,12 @@
 | `data/roadmap` | [quanttide-roadmap-of-consulting-management](https://github.com/quanttide/quanttide-roadmap-of-consulting-management) | 咨询管理路线图 |
 | `data/brochure` | [quanttide-brochure-of-consulting-management](https://github.com/quanttide/quanttide-brochure-of-consulting-management) | 咨询管理宣传册 |
 
+## 子模块
+
+| 路径 | 仓库 | 说明 |
+|---|---|---|
+| `apps/qtcloud-consult` | [qtcloud-consult](https://github.com/quanttide/qtcloud-consult) | 咨询云应用：解决方案清单 lite |
+
 ## 许可
 
 [CC BY 4.0](LICENSE)

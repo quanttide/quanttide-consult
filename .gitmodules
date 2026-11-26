@@ -16,3 +16,6 @@
 [submodule "data/brochure"]
 	path = data/brochure
 	url = https://github.com/quanttide/quanttide-brochure-of-consulting-management.git
+[submodule "apps/qtcloud-consult"]
+	path = apps/qtcloud-consult
+	url = https://github.com/quanttide/qtcloud-consult.git
