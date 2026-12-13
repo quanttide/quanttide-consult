@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- 标准库发布 Go 包 `0.1.0-beta.1`（标签 `go/v0.1.0-beta.1`，模块别名 `packages/go/v0.1.0-beta.1`）：`Solution` 与验收标准提取首次以 Go 模块形式可取；顺手修了 `release-go.yml` 的版本校验（`${RELEASE_TAG#go/}` 少去掉一个 `v`，门禁永远匹配不上 CHANGELOG）
+- `apps/qtcloud-consult` 的 provider 接入标准库模型：字段为 `id`/`name`/`parent`/`title`/`description`/`content`，去掉方向、状态、步骤与时间戳，列表过滤改 `?parent=`
+
 - `apps/qtcloud-consult` 补上 provider 的基础设施与发布路径：`manifests/terraform`（数据桶 `qtcloud-consult-provider`、FC 函数、HTTP 触发器，状态键 `qtcloud-consult/provider.tfstate`）与 `deploy-provider.yml`；桶已实际建成，provider 以 oss 驱动读写成真对象
 
 - **qtcloud-consult 文档归位**：provider 文档从 `src/provider/docs/` 上移到仓根 `docs/`，用户指南、开发指南、API 参考按 scope 分文件
