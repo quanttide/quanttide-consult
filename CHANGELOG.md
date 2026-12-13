@@ -5,6 +5,7 @@
 - **qtcloud-consult 文档归位**：provider 文档从 `src/provider/docs/` 上移到仓根 `docs/`，用户指南、开发指南、API 参考按 scope 分文件
 - **用户指南改为方案上线指南**：删除 `docs/user-guide/provider.md`，新增 `docs/user-guide/solution.md`，记录档案 → lite 的手工同步与 tag 发版流程
 - **lite 代码与数据分离**：方案数据移到 `src/lite/src/data/solutions.json`，`solutions.ts` 只留类型与读取入口
+- **lite 方案数据模型调整**：`name` / `title` / `description` / `content`，步骤合并为 Markdown 正文，移除方向、状态与事实源字段
 
 - **补齐二十档位**：新增并注册十三个子模块——`data/{context,library,archive,history,report}` 五个语境与资料仓、`docs/{tutorial,handbook,specification,gallery,essay,bylaw}` 六个文档仓、`packages/default`（quanttide-consult-toolkit，Go 与 TypeScript 两侧的方案模型共用一份契约向量）、`examples/quanttide-consult-lab`（实验室：lite 与 provider 两个 scope）；原先未检出的 `data/{brochure,insight,intention,roadmap}` 一并检出
 
