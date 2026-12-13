@@ -11,6 +11,7 @@
 - **lite 引入标准库**：`Solution` 类型改从 `quanttide-consult@0.1.0-alpha.1`（npm）引入
 - **lite 方案数据改为子方案模型**：`name` 取子方案唯一标识，新增 `parent` 指回父方案；标准库同步发 `0.1.0-alpha.2`
 - **子方案命名统一**：`name` 用 `{parent}-{child}`，如 `software-engineering-collect`
+- **解决方案文档与标准库**：gallery 新增《解决方案最佳实践》，specification 新增《解决方案领域模型》；标准库五语言补齐 `Solution` 模型、校验与验收标准提取
 
 - **补齐二十档位**：新增并注册十三个子模块——`data/{context,library,archive,history,report}` 五个语境与资料仓、`docs/{tutorial,handbook,specification,gallery,essay,bylaw}` 六个文档仓、`packages/default`（quanttide-consult-toolkit，Go 与 TypeScript 两侧的方案模型共用一份契约向量）、`examples/quanttide-consult-lab`（实验室：lite 与 provider 两个 scope）；原先未检出的 `data/{brochure,insight,intention,roadmap}` 一并检出
 
