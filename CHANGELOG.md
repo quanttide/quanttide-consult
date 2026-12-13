@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- `apps/qtcloud-consult` 新增 `src/cli`（量潮咨询云命令行工具，Rust）：`list` 看数据面已上架方案，`publish` 把 lite 清单推到数据面（按 id 对表，新建 / 替换 / 跳过，`--dry-run` 只算）；发 `cli/v0.1.0-alpha.1`
+- provider 发 `0.1.0-alpha.2`（模型接入标准库那版）；`deploy-provider.yml` 加版本门禁，回读改等 `/version` 报出本次版本
+- 用 CLI 把 lite 里定下来的五条方案推到线上 provider，落桶 `qtcloud-consult-provider`：`vibe-working`、`vibe-coding`、`software-engineering` 与它的两个子方案
+
 - **解决方案四仓发布**：`data/brochure` v0.1.0-alpha.1、`data/profile` v0.1.1、`docs/essay` v0.1.1、`docs/gallery` v0.1.0-rc.1；四段文法第三段由「方案」更名为「处方」，父仓指针同步更新。
 
 - 标准库发布 Go 包 `0.1.0-beta.1`（标签 `go/v0.1.0-beta.1`，模块别名 `packages/go/v0.1.0-beta.1`）：`Solution` 与验收标准提取首次以 Go 模块形式可取；顺手修了 `release-go.yml` 的版本校验（`${RELEASE_TAG#go/}` 少去掉一个 `v`，门禁永远匹配不上 CHANGELOG）
