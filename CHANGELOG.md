@@ -13,6 +13,7 @@
 - **子方案命名统一**：`name` 用 `{parent}-{child}`，如 `software-engineering-collect`
 - **解决方案文档与标准库**：gallery 新增《解决方案最佳实践》，specification 新增《解决方案领域模型》；标准库五语言补齐 `Solution` 模型、校验与验收标准提取
 - **解决方案模型补充 `id`**：specification 增加 UUID 必填属性；标准库五语言同步，TypeScript 发布 `0.1.0-alpha.4`
+- **lite 数据补充 `id`**：六条方案各补 UUID，依赖升级到 `quanttide-consult@0.1.0-alpha.4`
 
 - **补齐二十档位**：新增并注册十三个子模块——`data/{context,library,archive,history,report}` 五个语境与资料仓、`docs/{tutorial,handbook,specification,gallery,essay,bylaw}` 六个文档仓、`packages/default`（quanttide-consult-toolkit，Go 与 TypeScript 两侧的方案模型共用一份契约向量）、`examples/quanttide-consult-lab`（实验室：lite 与 provider 两个 scope）；原先未检出的 `data/{brochure,insight,intention,roadmap}` 一并检出
 
