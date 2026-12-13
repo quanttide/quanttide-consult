@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- **解决方案四仓发布**：`data/brochure` v0.1.0-alpha.1、`data/profile` v0.1.1、`docs/essay` v0.1.1、`docs/gallery` v0.1.0-rc.1；四段文法第三段由「方案」更名为「处方」，父仓指针同步更新。
+
 - 标准库发布 Go 包 `0.1.0-beta.1`（标签 `go/v0.1.0-beta.1`，模块别名 `packages/go/v0.1.0-beta.1`）：`Solution` 与验收标准提取首次以 Go 模块形式可取；顺手修了 `release-go.yml` 的版本校验（`${RELEASE_TAG#go/}` 少去掉一个 `v`，门禁永远匹配不上 CHANGELOG）
 - `apps/qtcloud-consult` 的 provider 接入标准库模型：字段为 `id`/`name`/`parent`/`title`/`description`/`content`，去掉方向、状态、步骤与时间戳，列表过滤改 `?parent=`
 
