@@ -6,20 +6,26 @@
 
 ## 子模块
 
-| 路径 | 仓库 | 说明 |
-|---|---|---|
-| `data/journal` | [quanttide-journal-of-consulting-management](https://github.com/quanttide/quanttide-journal-of-consulting-management) | 咨询管理日志 |
-| `data/profile` | [quanttide-profile-of-consulting-management](https://github.com/quanttide/quanttide-profile-of-consulting-management) | 咨询管理档案 |
-| `data/intention` | [quanttide-intention-of-consulting-management](https://github.com/quanttide/quanttide-intention-of-consulting-management) | 咨询管理意图 |
-| `data/insight` | [quanttide-insight-of-consulting-management](https://github.com/quanttide/quanttide-insight-of-consulting-management) | 咨询管理洞察 |
-| `data/roadmap` | [quanttide-roadmap-of-consulting-management](https://github.com/quanttide/quanttide-roadmap-of-consulting-management) | 咨询管理路线图 |
-| `data/brochure` | [quanttide-brochure-of-consulting-management](https://github.com/quanttide/quanttide-brochure-of-consulting-management) | 咨询管理宣传册 |
-
-## 子模块
-
-| 路径 | 仓库 | 说明 |
-|---|---|---|
-| `apps/qtcloud-consult` | [qtcloud-consult](https://github.com/quanttide/qtcloud-consult) | 咨询云应用：解决方案清单 lite |
+- `apps/qtcloud-consult` — QtCloud 咨询云应用
+- `packages/default` — 咨询管理标准库（quanttide-consult-toolkit）
+- `examples/quanttide-consult-lab` — 咨询管理实验室
+- `data/context` — 咨询管理语境
+- `data/journal` — 咨询管理日志
+- `data/profile` — 咨询管理档案
+- `data/intention` — 咨询管理意图
+- `data/insight` — 咨询管理洞察
+- `data/roadmap` — 咨询管理路线图
+- `data/brochure` — 咨询管理宣传册
+- `data/report` — 咨询管理报告
+- `data/library` — 咨询管理参考
+- `data/archive` — 咨询管理归档
+- `data/history` — 咨询管理历史
+- `docs/tutorial` — 咨询管理教程
+- `docs/handbook` — 咨询管理手册
+- `docs/specification` — 咨询管理标准
+- `docs/gallery` — 咨询管理案例集
+- `docs/essay` — 咨询管理札记
+- `docs/bylaw` — 咨询管理章程
 
 ## 许可
 

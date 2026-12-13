@@ -1,6 +1,9 @@
 # Changelog
 
 ## [Unreleased]
+
+- **补齐二十档位**：新增并注册十三个子模块——`data/{context,library,archive,history,report}` 五个语境与资料仓、`docs/{tutorial,handbook,specification,gallery,essay,bylaw}` 六个文档仓、`packages/default`（quanttide-consult-toolkit，Go 与 TypeScript 两侧的方案模型共用一份契约向量）、`examples/quanttide-consult-lab`（实验室：lite 与 provider 两个 scope）；原先未检出的 `data/{brochure,insight,intention,roadmap}` 一并检出
+
 - 注册 `apps/qtcloud-consult`（qtcloud-consult）：解决方案清单 lite，上架五个在研咨询方案
 
 - 初始化领域仓库：注册档案仓（`data/profile` → `quanttide-profile-of-consulting-management`）；journal、intention、insight、roadmap、brochure 其余五资产仓同日初始化注册，AGENTS 均已冷启动。
