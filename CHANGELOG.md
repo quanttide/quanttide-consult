@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- `apps/qtcloud-consult`：lite `0.1.0-rc.1` 改从 provider 取清单（不再打包方案内容），provider `0.1.0-alpha.4` 补 CORS；site/studio 的 HTTPS 已通
+
 - `apps/qtcloud-consult`：docs 按惯例补齐（总览 + 四个新开发页 + 命令行用法）；cli 发 `cli/v0.1.0-alpha.4`（五平台二进制挂 GitHub Release）；studio 首发 `studio/v0.1.0-alpha.2` 已部署，域名 http 502 / https 未通待查
 
 - `apps/qtcloud-consult` 的 lite 与 studio 接入账号系统（site 不接）：lite 清单要登录才出，已发 `lite/v0.1.0-beta.5` 并部署到 `lite.consult.cloud.quanttide.com`；studio 台账同样要登录，发版待定
