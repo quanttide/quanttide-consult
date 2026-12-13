@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- `apps/qtcloud-consult` 接入账号系统并接上 API 网关：provider `0.1.0-alpha.3`（写要认证、读公开），`api.quanttide.com/qtcloud-consult` 下七条路由已发布，cli 发 `0.1.0-alpha.3`（默认走网关）
+
 - `apps/qtcloud-consult` 新增 `src/cli`（量潮咨询云命令行工具，Rust）：`list` 看数据面已上架方案，`publish` 把 lite 清单推到数据面（按 id 对表，新建 / 替换 / 跳过，`--dry-run` 只算）；发 `cli/v0.1.0-alpha.1`
 - provider 发 `0.1.0-alpha.2`（模型接入标准库那版）；`deploy-provider.yml` 加版本门禁，回读改等 `/version` 报出本次版本
 - 用 CLI 把 lite 里定下来的五条方案推到线上 provider，落桶 `qtcloud-consult-provider`：`vibe-working`、`vibe-coding`、`software-engineering` 与它的两个子方案
