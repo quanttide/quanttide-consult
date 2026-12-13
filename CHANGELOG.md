@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- `apps/qtcloud-consult` 补上 provider 的基础设施与发布路径：`manifests/terraform`（数据桶 `qtcloud-consult-provider`、FC 函数、HTTP 触发器，状态键 `qtcloud-consult/provider.tfstate`）与 `deploy-provider.yml`；桶已实际建成，provider 以 oss 驱动读写成真对象
+
 - **qtcloud-consult 文档归位**：provider 文档从 `src/provider/docs/` 上移到仓根 `docs/`，用户指南、开发指南、API 参考按 scope 分文件
 - **用户指南改为方案上线指南**：删除 `docs/user-guide/provider.md`，新增 `docs/user-guide/solution.md`，记录档案 → lite 的手工同步与 tag 发版流程
 - **lite 代码与数据分离**：方案数据移到 `src/lite/src/data/solutions.json`，`solutions.ts` 只留类型与读取入口
