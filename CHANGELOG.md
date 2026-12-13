@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- `apps/qtcloud-consult` 的 lite 与 studio 接入账号系统（site 不接）：lite 清单要登录才出，已发 `lite/v0.1.0-beta.5` 并部署到 `lite.consult.cloud.quanttide.com`；studio 台账同样要登录，发版待定
+
 - `apps/qtcloud-consult` 接入账号系统并接上 API 网关：provider `0.1.0-alpha.3`（写要认证、读公开），`api.quanttide.com/qtcloud-consult` 下七条路由已发布，cli 发 `0.1.0-alpha.3`（默认走网关）
 
 - `apps/qtcloud-consult` 新增 `src/cli`（量潮咨询云命令行工具，Rust）：`list` 看数据面已上架方案，`publish` 把 lite 清单推到数据面（按 id 对表，新建 / 替换 / 跳过，`--dry-run` 只算）；发 `cli/v0.1.0-alpha.1`
