@@ -58,3 +58,6 @@
 [submodule "examples/quanttide-consult-lab"]
 	path = examples/quanttide-consult-lab
 	url = https://github.com/quanttide/quanttide-consult-lab.git
+[submodule "apps/qtconsult"]
+	path = apps/qtconsult
+	url = https://github.com/quanttide/qtconsult.git
