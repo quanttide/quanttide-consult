@@ -36,7 +36,7 @@
 
 `STATUS.md` 是子模块状态快照，不是事实源——版本事实源在各仓 tag 与 CHANGELOG，指针事实源在主仓库 gitlink。快照打日期戳，过时即刷新。
 
-- **版本**：取各仓根 scope 最新 tag（`git tag -l 'v*' | grep -v '/' | sort -V | tail -1`）；不用 `describe`，它会命中内部 scope 的 tag；不深入各仓内部 scope。
+- **版本**：取各仓根 scope 最新正式 tag（`git tag -l 'v*' | grep -v '/' | grep -v -- '-' | sort -V | tail -1`），只有预发布时记预发布；不用 `describe`，它会命中内部 scope 的 tag；不深入各仓内部 scope。
 - **指针与工作区**：`git submodule status` 前缀 `+` 即指针落后；工作区改动用 `git -C <仓> status --porcelain`。
 - **刷新时机**：子模块发版、主仓库更新指针之后，顺手重排快照表。
 
