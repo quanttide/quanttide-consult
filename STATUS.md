@@ -5,7 +5,7 @@
 | 仓库 | 主 scope | 版本 | 指针 | 工作区 |
 | --- | --- | --- | --- | --- |
 | apps/qtcloud-consult | 根 | v0.1.0 | 同步 | 干净 |
-| apps/qtconsult | 根 | v0.3.2 | 同步 | 1 处修改 |
+| apps/qtconsult | 根 | v0.3.2 | 同步 | 干净 |
 | data/archive | 根 | — | 同步 | 干净 |
 | data/brochure | 根 | v0.1.1 | 同步 | 干净 |
 | data/context | 根 | — | 同步 | 干净 |
