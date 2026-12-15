@@ -4,8 +4,8 @@
 
 | 仓库 | 主 scope | 版本 | 指针 | 工作区 |
 | --- | --- | --- | --- | --- |
-| apps/qtcloud-consult | studio | studio/v0.1.1 | 落后 | 6 处修改 |
-| apps/qtconsult | cli | cli/v0.1.0-alpha.3 | 同步 | 1 处修改 |
+| apps/qtcloud-consult | 根 | v0.1.0 | 落后 | 6 处修改 |
+| apps/qtconsult | 根 | v0.3.2 | 同步 | 1 处修改 |
 | data/archive | 根 | — | 同步 | 干净 |
 | data/brochure | 根 | v0.1.1 | 同步 | 干净 |
 | data/context | 根 | — | 同步 | 干净 |
@@ -24,7 +24,7 @@
 | docs/specification | 根 | v0.1.0 | 同步 | 干净 |
 | docs/tutorial | 根 | v0.1.0 | 同步 | 干净 |
 | examples/quanttide-consult-lab | 根 | — | 同步 | 干净 |
-| packages/default | rust | rust/v0.1.2 | 落后 | 干净 |
+| packages/default | 根 | v0.1.0 | 落后 | 干净 |
 
 ## 说明
 
