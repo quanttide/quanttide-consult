@@ -30,4 +30,4 @@
 
 - **指针落后**：子模块已有新提交，主仓库 gitlink 未更新。docs 三仓各落后 1 笔（发版日志整理）；qtcloud-consult 与 packages/default 落后笔数未清点。更新指针按主仓库惯例（`chore: 更新 ×× 子模块指针`）另行执行。
 - **版本 —**：仓库有提交但尚未打 tag。
-- **刷新快照**：`git submodule status` 加各仓 `git describe --tags --abbrev=0`，改完重排本表。
+- **刷新快照**：版本取根 scope 最新 tag（`git tag -l 'v*' | grep -v '/' | sort -V | tail -1`），指针看 `git submodule status`，改完重排本表。
