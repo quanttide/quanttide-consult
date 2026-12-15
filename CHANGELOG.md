@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- `docs/bylaw` 新增《量潮解决方案编制工作章程》：人机职责与反迎合、澄清/总结/验证三阶段、质量六维与方案状态、证据纪律、内容分置成章；方案结构以案例集四段文法为准，不另立结构
+
 - `apps/qtcloud-consult`：lite `0.1.0-rc.1` 改从 provider 取清单（不再打包方案内容），provider `0.1.0-alpha.4` 补 CORS；site/studio 的 HTTPS 已通
 
 - `apps/qtcloud-consult`：docs 按惯例补齐（总览 + 四个新开发页 + 命令行用法）；cli 发 `cli/v0.1.0-alpha.4`（五平台二进制挂 GitHub Release）；studio 首发 `studio/v0.1.0-alpha.2` 已部署，域名 http 502 / https 未通待查
